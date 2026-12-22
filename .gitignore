@@ -1,0 +1,9 @@
+data/
+*.nii
+*.nii.gz
+*.dcm
+*.csv
+*.pt
+*.pth
+.ipynb_checkpoints/
+.vscode/
