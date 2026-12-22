@@ -7,3 +7,7 @@ data/
 *.pth
 .ipynb_checkpoints/
 .vscode/
+__pycache__/
+runs/
+outputs/
+.env
